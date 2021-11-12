@@ -1,4 +1,4 @@
-Date/Location: 14-November-2021 at 7.00 pm in Google meet.
+# Date/Location: 14-November-2021 at 7.00 pm in Google meet.
 
 # Information Updates/Reminders
 ===============================
