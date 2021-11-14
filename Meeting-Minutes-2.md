@@ -1,4 +1,4 @@
-**Date/Location: 14-Nov -2020,Google meet 
+*Date/Location*: 14-Nov -2020,Google meet 
 Attendees:  Mohammad Fahim Hassan (MFH), Raisa Nusrat Chowdhury (RNC), Arshaduzzaman Fahim (AZF), Fowzia Ali Ria (FAR)
  
 Start Time: 7.00pm
