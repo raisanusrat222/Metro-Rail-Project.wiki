@@ -6,9 +6,9 @@
 **End Time:** 8.30pm
 
 **Decisions:**
-The team decided what to write in the appendix that will be used in the SRS document.
-The team decided on what documentation tool to use.
-The team decided what coding standards should be followed.
+* The team decided what to write in the appendix that will be used in the SRS document.
+* The team decided on what documentation tool to use.
+* The team decided what coding standards should be followed.
 
 **Action:**
 * Checked SRS  Introduction
