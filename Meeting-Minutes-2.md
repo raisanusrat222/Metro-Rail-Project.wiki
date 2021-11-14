@@ -16,4 +16,8 @@ The team decided what coding standards should be followed.
 * Checked Functional Requirements in SRS
 * Checked Non-Functional Requirements in SRS
 
-|Action  | Allocated Team Members | Deadline |
+|Actions            | Allocated Team Member     |Deadline
+|-------------      | -----------------------   |-------------
+|Appendix in SRS    |RNC                        |15/11/21
+|Coding Standard    |RNC, AZF                   |18/11/21
+|Documentation Tools| MFH,FAR                   |18/11/21
