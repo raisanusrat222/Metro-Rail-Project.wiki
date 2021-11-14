@@ -15,6 +15,7 @@ The team decided what coding standards should be followed.
 * Checked SRS Overall Description 
 * Checked Functional Requirements in SRS
 * Checked Non-Functional Requirements in SRS
+* Distribute Task for coding standard and documentation tools
 
 |Actions            | Allocated Team Member     |Deadline
 |-------------      | -----------------------   |-------------
