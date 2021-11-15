@@ -27,37 +27,38 @@ We are going to build a web-based application that will be very useful for the g
 
 ## 2.2 User Classes and Characteristics
 The user should be familiar with the daily or monthly e-ticket system, transaction process. The user may require knowledge of the metro train timetable. A user must have a fundamental understanding of how to utilize the internet. This program is user-friendly, which means that users may use it without difficulty to save their valuable time.
-•	The user can be anyone.
-•	The user may be an authoritative figure.
+*	The user can be anyone.
+*	The user may be an authoritative figure.
 
 ## 2.3 User needs
-•	The user can search for daily or monthly tickets.
-•	The user can browse for tickets for the Card system.
-•	It is possible that the user will need to inspect the environment both inside and outside the metro rail.
-•	User can postpone their tickets
-•	The user can view the metro train schedule.
-•	The user can look up the price of tickets from one stoppage to another
-•	User may choose online payment
-•	Administrator can check the selling history and all information
+*	The user can search for daily or monthly tickets.
+*	The user can browse for tickets for the Card system.
+*	It is possible that the user will need to inspect the environment both inside and outside the metro rail.
+*	User can postpone their tickets
+*	The user can view the metro train schedule.
+*	The user can look up the price of tickets from one stoppage to another
+*	User may choose online payment
+*	Administrator can check the selling history and all information
 ## 2.4	Operating Environment
 
 Operating environment for the Metro rail system is listed below:
 
-•	Operating system: As it is a web app any kind of operating system that supports browsing will be able to run it.
-•	Database: MySQL
-•	Platform: Python, Django Framework.
+*	Operating system: As it is a web app any kind of operating system that supports browsing will be able to run it.
+*	Database: MySQL
+*	Platform: Python, Django Framework.
 ## 2.5	Design and Implementation Constraints
-•	We have to develop the application in Python language.
-•	The developed system must work in the client’s operating environment, which is Windows.
-•	We have to finish the project within 2 months.
+*	We have to develop the application in Python language.
+*	The developed system must work in the client’s operating environment, which is Windows.
+*	We have to finish the project within 2 months.
+
 ##2.6	Assumptions and Dependencies
-•	Users have internet connection
-•	Users can read and write English.
-•	Users have devices that support internet service. 
-•	Users are familiar with web browsing and can interact with website
-•	Users are comfortable with e-ticket terms.
-•	Users are familiar with online payment system.
-•	Employee users should be familiar with ticket selling and checking details
+*	Users have internet connection
+*	Users can read and write English.
+*	Users have devices that support internet service. 
+*	Users are familiar with web browsing and can interact with website
+*	Users are comfortable with e-ticket terms.
+*	Users are familiar with online payment system.
+*	Employee users should be familiar with ticket selling and checking details
 
 
 
@@ -250,5 +251,10 @@ If the database is damaged for some reason, there should be a recovery method th
 * The entire system's reliability is determined by the dependability of the individual components. The backup of the database, which is constantly maintained and updated to reflect the most current changes, should be the key of the system's stability.
 * The operating system must handle predicted and unexpected failures in a way that prevents data loss and prolonged downtime.
 
-# Appendix A
-to be added
+# Appendix A : Glossary
+**SRS: A software requirements specification (SRS) is a detailed description of a software system that will be created. The software requirements specification specifies functional and non-functional requirements, as well as a collection of use cases that explain the user interactions that the program must allow for ideal interaction.
+
+**TTE: The traveling teaching examiner (TTE) inspects tickets before allowing people to enter areas that are exclusively accessible to legitimate ticket holders. He will guarantee that the passengers' tickets are validated. It will aid the metro train system in identifying illegal passengers.
+
+**NID: The National Identity Card (NID) is a mandatory identity card provided to all Bangladeshi citizens upon reaching the age of 18. The NID is a government-issued picture ID, similar to the Bangladeshi driver's license, which is a biometric, microchip-enabled, smart identity card. Bangladeshi people must have an NID to access a variety of vital state services
+
