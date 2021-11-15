@@ -18,9 +18,74 @@
 | Md. Arshaduzzaman Fahim | 15.11.2021      |  Added Non Functional Requirements | 2.0 |
 | Raisa Nusrat Chowdhury |  15.11.2021    |  Added Overall Description            | 3.0 |
 | Raisa Nusrat Chowdhury|    15.11.2021      | Added Appendix             |   4.0 |
-|  |        |              |    |
+| Fowzia Ali Ria | 15.11.21 | | Added Introduction | 5.0 |
+|  |       |              |    |
 # Introduction
-to be added
+
+One of the most challenging and complicated issues in city management in the present decade for
+Bangladesh is the traffic problem. This traffic congestion problem in Bangladesh are increasing at
+an alarming rate. With a view to saving Dhaka from the unbearable traffic jam, metro rail project
+has finally completed. It will save thousands of work hours by reducing traffic jams. But traditional
+ticketing model of passengers buying a ticket before being able to travel on the transport network
+leading to long lines during peak periods as people wait in line for tickets. If some of this ticket
+service could be provided online this will decrease the unnecessary waiting in long line as well as
+ensures a smooth buying process.
+ ## 1.1 Purpose
+To create a “ Bangladesh Metro Rail E-ticketing Service” Web application that allow users to check
+the train schedule, buy and pay for online tickets, sending out emails to confirm the booking, get
+different types of smart membership card for a specific time period for specific place and get other
+information about the trains and tickets. And also through this website anyone can contact the
+authority anytime anywhere. Basically it create a platform where users can place their save booking
+at a time that is most convenient for them and pay through this website, which also save a lot of
+time.
+ ## 1.2 Intended Audience
+* Developers
+* Project Testers
+* Marketing Department
+## 1.3 Intended Use
+## Developers:
+Developers can use this SRS to acknowledge the purpose of this project and what the target
+application is going to be like. Can also easily understand the feathers so that in future they can
+easily focus on specific parts which needed to be improved or adding any new feathers or functions.
+## Project Testers:
+Testers can use this SRS to review and analyze the requirements and understanding if there are any
+specific prerequisites required for testing the software. The SRS will provide the benefit of testing
+include preventing bugs, improving performance and reducing development costs. 
+## Marketing Departments:
+Using this SRS marketing department can acknowledge about the program so that they can easily
+come up with the best strategies to promote this project to reach out the users fast which will help
+and make their life easier.
+## 1.4 Product Scope
+This web based application help users to book their ticket online, view the fair and the route map.
+Users are required to enter the source and destination station, when they enter the data then the
+system will display fair details and route map.
+Benefits of this application:
+* Users can view the route distance and time schedule of the trains.
+* User can view fare chart.
+* Users can check the availability of the tickets.
+* Users can buy and pay ticket online.
+* User can cancel their booking with 100% refund for a specific amount of time.
+* Users can get monthly/yearly based smart membership card.
+* Users can renew their smart membership card.
+* Users can directly contact with the authority of the metro rail station.
+* Users can preview the stations and the trains.
+* Users can give any kind personal opinion, feedback or advice on the website.
+* Admin can check on users as well as add stations, trains and routes.
+
+## Objective:
+* Give a safe online ticket service to public.
+* Give a proper information about Bangladesh metro rail online service.
+## Goals:
+* Our goal is to ensure that everyone can view the time schedule and the route of the metro
+online and book accordingly without wasting any time being waiting in the queues.
+* We are providing online service so users can book their ticket instant from anywhere and
+pay safely.
+* We are providing a proper management system to employee and administrator of metro rail.
+## 1.5 Risk Definitions
+## Server traffic can be caused from too many users.
+* Fraud users can’t be detected.
+* Present condition of inside the trains may not be identical to the pictures which was shown
+on the website.
 # Overall descriptions
 ## 2.1 Product Perspective
 We are going to build a web-based application that will be very useful for the general people also for the metro railway authority to conduct the massive system. Though railway system is introduced to us so it is an updated version of that system. We are going to build it because the metro railway is introduced for the developing our country into a new corner and this web application will help the users to save from hassle.
