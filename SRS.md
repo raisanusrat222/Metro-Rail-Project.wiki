@@ -22,10 +22,10 @@
 # Introduction
 to be added
 # Overall descriptions
-##2.1 Product Perspective
+## 2.1 Product Perspective
 We are going to build a web-based application that will be very useful for the general people also for the metro railway authority to conduct the massive system. Though railway system is introduced to us so it is an updated version of that system. We are going to build it because the metro railway is introduced for the developing our country into a new corner and this web application will help the users to save from hassle.
 
-##2.2 User Classes and Characteristics
+## 2.2 User Classes and Characteristics
 The user should be familiar with the daily or monthly e-ticket system, transaction process. The user may require knowledge of the metro train timetable. A user must have a fundamental understanding of how to utilize the internet. This program is user-friendly, which means that users may use it without difficulty to save their valuable time.
 •	The user can be anyone.
 •	The user may be an authoritative figure.
@@ -39,14 +39,14 @@ The user should be familiar with the daily or monthly e-ticket system, transacti
 •	The user can look up the price of tickets from one stoppage to another
 •	User may choose online payment
 •	Administrator can check the selling history and all information
-##2.4	Operating Environment
+## 2.4	Operating Environment
 
 Operating environment for the Metro rail system is listed below:
 
 •	Operating system: As it is a web app any kind of operating system that supports browsing will be able to run it.
 •	Database: MySQL
 •	Platform: Python, Django Framework.
-##2.5	Design and Implementation Constraints
+## 2.5	Design and Implementation Constraints
 •	We have to develop the application in Python language.
 •	The developed system must work in the client’s operating environment, which is Windows.
 •	We have to finish the project within 2 months.
