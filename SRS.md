@@ -88,7 +88,9 @@ pay safely.
 on the website.
 # Overall descriptions
 ## 2.1 Product Perspective
-We are going to build a web-based application that will be very useful for the general people also for the metro railway authority to conduct the massive system. Though railway system is introduced to us so it is an updated version of that system. We are going to build it because the metro railway is introduced for the developing our country into a new corner and this web application will help the users to save from hassle.
+We are going to build a web-based application that will be very useful for the general public and also for the metro railway authorities to conduct the massive system. Though railway system is introduced to us, so it is an updated version of that system. We are going to build it because the metro railway will take our country into a new corner of development, and this web application will help users to save time and effort, which is going to be an addition to the development of our country.
+
+
 
 ## 2.2 User Classes and Characteristics
 The user should be familiar with the daily or monthly e-ticket system, transaction process. The user may require knowledge of the metro train timetable. A user must have a fundamental understanding of how to utilize the internet. This program is user-friendly, which means that users may use it without difficulty to save their valuable time.
