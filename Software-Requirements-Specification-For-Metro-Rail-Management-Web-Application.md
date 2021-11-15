@@ -1,0 +1,169 @@
+# Prepared by 
+
+**Raisa Nusrat Chowdhury -1821493642**
+
+**Md. Arshaduzzaman Fahim -1821384642**
+
+**Mohammad Fahim Hassan	-1821217042**
+
+**Fowzia Ali Ria -1821656642**
+
+
+# Revision History
+
+|   Name     | Date | Reasons for changes           |Version             |
+| ------------- | -------------         | ------------- |  ------------- |
+|Mohammad Fahim Hassan | 15.11.2021          |  Added Functional Requirements   | 1.0 |
+|  |       |          |  |
+|  |      |              |   |
+| |          |              |    |
+|  |        |              |    |
+
+# Requirements 
+## 3.1	Functional Requirements
+
+1.	**As a** user,<br>
+     **I want** to check the train schedule,<br>
+      **So that,** I can plan my trip accordingly.<br>
+
+**Confirmation:**
+* 	User will find the Train Schedule option on Navigation bar of the homepage.
+* 	User has to just click on that, it will take them to a page where they have to provide the information of their source station and destination.
+* 	User will also provide the date they want to make the trip. This is optional.
+* 	If any or multiple train takes the route of the provided source and destination, this system will show basic information of those trains and it will also show the arrival time at the source station and reaching time at the destination. 
+
+
+2.	**As a** user,<br>
+      **I want** to buy my ticket online,<br> 
+      **So that** I don’t face the hassle of standing on the queue in front of ticket counter at the station.<br> 
+
+**Confirmation:**
+* 	User will find the ‘Buy Tickets” option on the navigation bar of the homepage.
+* 	User has to click on that option and select the train they intends to ride on. 
+* 	User has to provide some information. Which are: their source, destination, trip date.
+* 	User also has to provide some personal information like, their name and phone number or email address.
+* 	User has to pay online for this ticket by using mobile banking options or Card.
+* 	User will get a soft copy of ticket, once the payment is done and purchase is confirmed through SMS/ email.
+* 	User has to print the soft copy of ticket.
+
+
+3.	**As a** user,<br> 
+      **I want** to sign up for premium deal for a specific time period as I travel regularly,<br> 
+      **So that** I don’t need to buy ticket and pay every day.<br>
+
+**Confirmation:**
+* 	User who travels same route every day, will be able to sign up for a premium membership.
+* 	User has to sign up for this premium deal by providing their personal information like, Name, address, Phone number and email.
+* 	User has to create an online account to get the membership. They has to create a unique username with password to access the account in future.
+* 	User will get an efficient monthly, half yearly or yearly deal in comparison to the regular purchase of tickets.
+* 	User has to select their package and provide NID information for security concern.
+* 	User has to pay online for that deal at once, using mobile banking platforms or card.
+* 	User will receive a membership status and an E-ticket that is reusable for the specified time period.
+* 	If the NID information is not valid, the user won’t receive the membership status.
+
+
+4.	**As a** premium member,<br>
+            **I want** to renew my membership online,<br> 
+            **So that** I don’t need to provide all my information again.<br>
+
+**Confirmation:**
+* 	User will be able to renew their premium deal by just simply logging into their account.
+* 	User have to just check the previously provided information and confirm that.
+* 	If they want to switch to another premium deal, they can do that as well.
+* 	User have to confirm the payment again.
+
+
+5.	**As a** premium member, <br>
+      **I want** to receive an electronic membership card and apply for it online, <br>
+      **So that** I don’t need to visit metro rail office for it.<br>
+
+**Confirmation:**
+* 	User will be able to apply for the electronic membership card online by Logging into their account they created while getting membership. 
+* 	They has to provide basic information to get the membership card.
+* 	If the administration approves their application they will send a confirmation SMS/ Email to the member. Administration will probably send the card later to the provided address using trustable medium.
+* 	If the administration doesn’t approve the application, they will send a SMS/ Email stating the rejection.
+
+
+6.	**As a** User, I want to know about the basic information about the trains, <br>
+      **I want** to be aware of facilities, safety cautions taken by authority and environment, I want to see pictures of the inside and outside of train, <br>
+     **So that** I can decide which compartment to ride on and weather the trains are safe to travel or not.<br>
+
+**Confirmation:**
+* 	User will be able to see the facility provided in the trains with picture included. This option will be provide in “About Us” Option on navigation bar.
+* 	Safety and Security measures taken by authority will be written there as well with proper description.
+
+
+7.	**As a** User, <br>
+      **I want** a forum on the website,<br>
+      **So that** I can contact the authority easily to complain about any valid issue I face in future.<br>
+
+**Confirmation:**
+* 	User will be able to post about their complaints by logging into their member account.
+* 	If the user doesn’t have any membership or account, then they can just proceed to complain using “general passenger” option and provide their name and phone number. Then post their complaint.
+
+
+8.	**As a** User, <br>
+      **I want** to be able to cancel my ticket. <br>
+**So that** I don’t face any financial loss.<br>
+
+**Confirmation:**
+* 	User will be able to cancel their ticket by using their ‘ticket no’. 
+* 	If they cancel the trip two days before the trip, then they will get a full refund. After two days they will only receive half refund.
+* 	User will receive a cancellation slip, by showing that to administration office they will receive the refund.
+
+
+9.	**As a** User,<br>
+      **I want** to be able to postpone my ticket.<br> 
+      **So that** I don’t face any financial loss and cope up with sudden change in plan.<br>
+
+**Confirmation:**
+* 	User will be able to postpone their trip by using their ticket no. 
+
+
+10.	**As a** User, <br>
+      **I want** to see the fare chart and distance of metro trains,<br> 
+      **So that** I can have an idea of price and distance before trip.<br>
+
+**Confirmation:**
+* 	User will be able to see the fare chart for each metro train and see the details of of distance traveled.
+
+
+
+
+11.	**As an** Employee/Booking Clerk, <br>
+      **I want** to be able to access the ticket selling system,<br>
+      **So that** I can sell tickets from ticket counter at station to people who wants to buy ticket on spot.<br>
+
+
+**Confirmation:** 
+* 	Employees will have their own account, they will receive specific username and password from the administration. 
+* 	Employees will log in with their specific username and password. Only with those specific username and password they will be able to access the “ticket selling tab”.
+* 	Employees will provide passenger source and destination information of the passenger on the tab. Every ticket will have a unique “ticket no”.
+
+
+12.	**As an** employee/TTE, <br>
+      **I want** an option to check weather a ticket is valid or not, <br>
+      **So that** passenger don’t travel with fake or old tickets.<br>
+
+**Confirmation:**
+* 	Employees with specific Username and password can log into the ticket checking tab.
+* 	Employees will provide the ticket no there and check if the ticket is valid for that date or not.
+* 	If the ticket no is invalid, the system will notify that.
+
+
+13.	**As an** administrator,<br>
+      **I want** to able to see the ticket selling history and information on the website, <br>
+      **So that** I can conduct administrative procedures properly. <br>
+
+**Confirmation:**
+* 	Administrators with specific Username and password can log into the system and check the selling history.
+
+
+14.	**As an** administrator, <br>
+      **I want** a forum where people can submit their feedbacks about metro travel experience, <br>
+      **So that** we can know what and where to improve. 
+
+**Confirmation:**
+* 	User will be able to post their feedbacks on a forum on the website.
+* 	If any user posts any feedback, the administrator will be able to see it.
+<br>
