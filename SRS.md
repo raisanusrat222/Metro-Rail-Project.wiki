@@ -19,7 +19,10 @@
 |  |      |              |   |
 | |          |              |    |
 |  |        |              |    |
-
+# Introduction
+to be added
+# Overall descriptions
+to be added
 # Requirements 
 ## 3.1	Functional Requirements
 
@@ -168,3 +171,9 @@
 * 	User will be able to post their feedbacks on a forum on the website.
 * 	If any user posts any feedback, the administrator will be able to see it.
 <br>
+
+## 3.2 Non Functional Requirements
+to be added
+
+# Appendix A
+to be added
