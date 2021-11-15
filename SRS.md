@@ -15,7 +15,7 @@
 |   Name     | Date | Reasons for changes           |Version             |
 | ------------- | -------------         | ------------- |  ------------- |
 |Mohammad Fahim Hassan | 15.11.2021          |  Added Functional Requirements   | 1.0 |
-|  |       |          |  |
+| Md. Arshaduzzaman Fahim | 15.11.2021      |  Added Non Functional Requirements | 2.0 |
 |  |      |              |   |
 | |          |              |    |
 |  |        |              |    |
@@ -173,7 +173,44 @@ to be added
 <br>
 
 ## 3.2 Non Functional Requirements
-to be added
+### **Performance Requirements:**
+* The system will require an initial load time based on the internet connection of the user and also the type of media that will be used to run the system.
+* The website should respond to any kind of interaction within two seconds.
+* The user limit on the website must be flexible enough to serve 20,000 users at once without any issue. <br>
+
+### **Security Requirements:**
+* The system should incorporate ‘Secured Socket Layer’ (SSL) method in all transactions that involves client’s confidential information.
+* The system should employ ‘captcha’ and encryption to prevent bots from booking tickets.
+* The system must automatically log out all customers after a period of inactivity.
+* The system should give access to only authorized administrators to the system's back-end servers.
+* The system should not leave any cookies revealing the user's password on the customer's device.
+* The system should encrypt sensitive data before transmitting across unsecure networks.
+* The system should send booking confirmation to the user's contact email address.
+* In case of invalid input, the system should assist the user in accurately filling out the mandatory fields for booking a ticket. <br>
+
+### **Safety Requirements:**
+If the database is damaged for some reason, there should be a recovery method that restores a previous copy of the database that was backed up to archival storage and recreates a more current state by performing committed transactions from the backed up log up to the point of failure. <br>
+
+### **Software Quality Attributes:**
+**Availability:**
+* The system should be available at all times, which means the user should be able to access it via a web browser 24/7.
+* Only when the system's server is down, access will be restricted. A substitute page will be displayed in the event of a hardware failure or database corruption, and database backups should be obtained from the server and stored by the administrator. The service will be resumed after that. <br>
+
+**Maintainability:**
+* The database should be maintained using a commercial database, and the website should be handled by the application server. In the event of a failure, the program will be re-initialized.
+* Additionally, the program is being designed with modularity in mind so that it can be maintained efficiently. <br>
+
+**Portability:**
+* The application will be built using HTML and a scripting language. As a result, the end-user element should be totally portable, and any system that runs a web browser should be able to access the system's functionality, including any hardware platform.
+* The system should run on PC, Laptops. <br>
+
+**Usability:**
+* The system should be developed in a user-friendly environment so that metro rail users and administrators may perform various activities quickly, easily and efficiently.
+* The system should be easy to learn for the users and should satisfy maximum needs of the users. <br>
+
+**Reliability:**
+* The entire system's reliability is determined by the dependability of the individual components. The backup of the database, which is constantly maintained and updated to reflect the most current changes, should be the key of the system's stability.
+* The operating system must handle predicted and unexpected failures in a way that prevents data loss and prolonged downtime.
 
 # Appendix A
 to be added
