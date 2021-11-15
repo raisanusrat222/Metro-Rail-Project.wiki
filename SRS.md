@@ -44,7 +44,7 @@ The user should be familiar with the daily or monthly e-ticket system, transacti
 Operating environment for the Metro rail system is listed below:
 
 *	Operating system: As it is a web app any kind of operating system that supports browsing will be able to run it.
-*	Database: MySQL
+*	Database: MySQL/SQLite
 *	Platform: Python, Django Framework.
 ## 2.5	Design and Implementation Constraints
 *	We have to develop the application in Python language.
