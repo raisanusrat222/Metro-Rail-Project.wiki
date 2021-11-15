@@ -82,7 +82,7 @@ online and book accordingly without wasting any time being waiting in the queues
 pay safely.
 * We are providing a proper management system to employee and administrator of metro rail.
 ## 1.5 Risk Definitions
-## Server traffic can be caused from too many users.
+* Server traffic can be caused from too many users.
 * Fraud users can’t be detected.
 * Present condition of inside the trains may not be identical to the pictures which was shown
 on the website.
