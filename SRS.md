@@ -51,7 +51,7 @@ Operating environment for the Metro rail system is listed below:
 *	The developed system must work in the client’s operating environment, which is Windows.
 *	We have to finish the project within 2 months.
 
-##2.6	Assumptions and Dependencies
+## 2.6	Assumptions and Dependencies
 *	Users have internet connection
 *	Users can read and write English.
 *	Users have devices that support internet service. 
@@ -251,10 +251,10 @@ If the database is damaged for some reason, there should be a recovery method th
 * The entire system's reliability is determined by the dependability of the individual components. The backup of the database, which is constantly maintained and updated to reflect the most current changes, should be the key of the system's stability.
 * The operating system must handle predicted and unexpected failures in a way that prevents data loss and prolonged downtime.
 
-# Appendix A : Glossary
-**SRS: A software requirements specification (SRS) is a detailed description of a software system that will be created. The software requirements specification specifies functional and non-functional requirements, as well as a collection of use cases that explain the user interactions that the program must allow for ideal interaction.
+# Appendix A: Glossary
+**SRS:** A software requirements specification (SRS) is a detailed description of a software system that will be created. The software requirements specification specifies functional and non-functional requirements, as well as a collection of use cases that explain the user interactions that the program must allow for ideal interaction.
 
-**TTE: The traveling teaching examiner (TTE) inspects tickets before allowing people to enter areas that are exclusively accessible to legitimate ticket holders. He will guarantee that the passengers' tickets are validated. It will aid the metro train system in identifying illegal passengers.
+**TTE:** The traveling teaching examiner (TTE) inspects tickets before allowing people to enter areas that are exclusively accessible to legitimate ticket holders. He will guarantee that the passengers' tickets are validated. It will aid the metro train system in identifying illegal passengers.
 
-**NID: The National Identity Card (NID) is a mandatory identity card provided to all Bangladeshi citizens upon reaching the age of 18. The NID is a government-issued picture ID, similar to the Bangladeshi driver's license, which is a biometric, microchip-enabled, smart identity card. Bangladeshi people must have an NID to access a variety of vital state services
+**NID:** The National Identity Card (NID) is a mandatory identity card provided to all Bangladeshi citizens upon reaching the age of 18. The NID is a government-issued picture ID, similar to the Bangladeshi driver's license, which is a biometric, microchip-enabled, smart identity card. Bangladeshi people must have an NID to access a variety of vital state services
 
