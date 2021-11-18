@@ -32,3 +32,36 @@ Package and module names should be in lower case and short. The use of underscor
 ### Exception Names:
 
  Exceptions should be classes, the class naming convention applies here. However, you should use the suffix "Error" on your exception names (if the exception actually is an error).
+
+<br>
+
+# Layout Convention: 
+### **Indentation:** 
+* Tabs should be used rather than spaces for indentation.
+* A single tab should be used for per indentation level. <br> <br>
+**Example:**  <pre> if x>2 <br>    print (“it works“) </pre>
+                  
+* For line continuations, ‘Hanging indent’ should be used. This means, the final non-whitespace character of a line is used as the initial parenthesis of a parenthesized statement, with successive lines indented till the closing parenthesis. <br> <br>
+**Example:**<pre>  x = function( <br>     first_arg, second_arg, <br>     third_arg, fourth_arg) </pre>
+            
+* If hanging indent is to be used for function definition, an extra indentation (2 tabs) should be used to differentiate the continuation line of arguments from the function's code. <br> <br>
+**Example:**<pre>   def function( <br>         a1, a2, <br>         a3, x): <br>      return x </pre>
+           
+* If the conditional portion of an if-statement is large enough to need several lines, an extra indentation (2 tabs) should be added on the conditional continuation line to distinguish the code for that if statement from the condition. <br> <br>
+**Example:** <pre> if (a<5 and <br>       b>2) <br>    print(b)  </pre>
+             
+* Maximum length of a line should be 79 characters. <br>
+
+### **Blank Lines:** 
+* Top level functions and classes should be separated by 2 blank lines
+* Method definitions inside classes should be separated by single blank line.
+* A single blank line should be used between different steps inside a function.
+
+### **White Space:**
+* A white space should be added around assignment, arithmetic, comparison and Boolean operators. <br> <br>
+**Example:**  <pre> x = a + b </pre>
+* If there are multiple operators in a statement, then white space should be added around the operator with least priority. <br> <br>
+**Example:** <pre>  a = b**2 + c <br>  x = (a+1) * (b-2) <br>  if a<x and  x/5==0: </pre>
+            
+* A white space should be added after keywords such as- if, else, do, while, for and foreach.
+
