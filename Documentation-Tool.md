@@ -3,8 +3,8 @@
 Sphinx is a great tool for creating excellent and creative documentation. It is originally created for "Phython Documentation" by Georg Brandi.
 ## Installation Process:
 Follow the steps in the YouTube Video which is attached below (Link Given):
-Link: [Installation] (https://youtu.be/J00rWrfn5OM)
-Link: [Read about more] (https://www.freecodecamp.org/news/sphinx-for-django-documentation-2454e924b3bc/?fbclid=IwAR2G0f-CxJ-kl5EAh5gTI-FP1odkWM01-qrQOtO_gBoJQZm_8WU9L91yYd8)
+Link: [Installation](https://youtu.be/J00rWrfn5OM)
+Link: [Read about more](https://www.freecodecamp.org/news/sphinx-for-django-documentation-2454e924b3bc/?fbclid=IwAR2G0f-CxJ-kl5EAh5gTI-FP1odkWM01-qrQOtO_gBoJQZm_8WU9L91yYd8)
 ## Reasons for Using:
 Sphinx is a tool to build documents from the code. Supports many programming languages as well as widely used in Python projects. Some Key features of sphinx are-
 * Output formats: It has different type of output formats such as HTML (including Windows HTML Help), ePub, Texinfo, Plain Text, LaTex ( for printable PDF versions).
