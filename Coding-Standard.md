@@ -1,11 +1,12 @@
-Some Key points :
+A coding standard makes sure that all the developers working on the project are following certain specified guidelines. The code can be easily understood and proper consistency is maintained.: The purpose of having a coding standard is to improve readability, reusability, maintainability, reduce the complexity of the code, and so on.
+
 Naming Conventions:
 -------------------
 Variables Name:
 ---------------
 * Local variable name should be in lower case and for multiple words variable should be in (snake_case). 
  Example: name, id, ticket_no
-* Global variable should use PascalCase
+* Global variable should use PascalCase.
 Example: GlobalScope
 *  Boolean type variable can start with “is/has/have”. (if it’s not necessary then you can use a general naming convention). 
 Example : is_employee=True
