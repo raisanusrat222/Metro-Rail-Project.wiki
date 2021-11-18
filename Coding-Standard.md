@@ -2,8 +2,8 @@ A coding standard makes sure that all the developers working on the project are 
 
 ## Naming Conventions:
 
-Variables Name:
----------------
+### Variables Name:
+
 * Local variable name should be in lower case and for multiple words variable should be in (snake_case). 
  Example: name, id, ticket_no
 * Global variable should use PascalCase.
