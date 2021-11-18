@@ -1,6 +1,6 @@
 A coding standard makes sure that all the developers working on the project are following certain specified guidelines. The code can be easily understood and proper consistency is maintained.: The purpose of having a coding standard is to improve readability, reusability, maintainability, reduce the complexity of the code, and so on.
 
-###Naming Conventions:
+## Naming Conventions:
 
 Variables Name:
 ---------------
