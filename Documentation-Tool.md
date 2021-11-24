@@ -19,13 +19,13 @@ Sphinx is a tool to build documents from the code. Supports many programming lan
 
 
 ## Source Code Documentation Example:
-###  **Source Code:**
+###  **Source Code**
 ![source code Documentation](https://user-images.githubusercontent.com/94025472/143184950-0b02e678-c907-4f4f-8f72-23193f9a824a.PNG)
 
 
 
 
-###  **HTML Documentation:**
+###  **HTML Documentation**
 
 ![Documentation html](https://user-images.githubusercontent.com/94025472/143184571-0d5af432-ca00-4d83-964c-73122bbe3a39.PNG)
 
