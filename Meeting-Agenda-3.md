@@ -1,6 +1,6 @@
 ## Date/Location: 26-November -2021 at 11:30 AM in Google meet
-##Information Updates/Reminders:
-*The next 1 week, we are going to work on used case diagram, use case details and UI draft.
+## Information Updates/Reminders:
+* The next 1 week, we are going to work on used case diagram, use case details and UI draft.
 ## Decisions Needed
 * Decision about the project feathers and functionalities.
 * Decision about ER-diagram and database schema.
