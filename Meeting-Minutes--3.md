@@ -1,6 +1,6 @@
 ## Date/Location: 26-Nov -2021, Google meet
 ## Attendees: Mohammad Fahim Hassan (MFH), Raisa Nusrat Chowdhury (RNC), Arshaduzzaman Fahim (AZF), Fowzia Ali Ria (FAR)
-## Start Time: 11:30 Am End Time: 1:0 0pm
+## Start Time: 11:30 Am End Time: 1:00pm
 ## Decisions:
 * The team decided what to write and what should be included in the User case diagram and its details.
 * Assigned members for each actions.
