@@ -90,7 +90,7 @@
 * 	At least one passenger bought a ticket before and has a valid ticket number
 
 **Postcondition:**
-*       Successful: Passenger can cancel a ticket successfully.
+*       Successful:    Passenger can cancel a ticket successfully.
 * 	Unsuccessful:  Due to network error or heavy traffics, passenger will unable to cancel the ticket
 **Exception:** 
 * 	Passenger provides wrong ticket number
