@@ -156,7 +156,96 @@
 **Exception:** 
 * 	Due to Database related issues or System error, actors may fail to Register.
 
-### Zaman's Part(to be added)
+### Tittle: Get Premium Membership
+**Actor:** Passenger <br><br>
+**Scenario:** <br>
+* Passengers will reach the home page.
+* They will find the register option from the home page.
+* They will find ‘Get Premium Membership’ option in the registration page.
+* They will register for a premium account by providing required personal and security information.
+* They will choose a unique Username and Password for themselves for login in future.
+* They will select a package from monthly, half-yearly or yearly deal in comparison to the regular purchase of tickets.
+* They will provide with their NID information for security concerns.
+* They will select a payment method for their selected deal.
+* System will verify the payment details.
+* Passengers will receive a membership status and a reusable E-ticket for the specified time of their selected package. <br>
+
+**Precondition:**
+* Passengers have to have internet connection and device
+* URL of registration Page or Access to Homepage
+* Passengers are familiar with web browsing and can interact with website
+* Passengers have to have Valid NID, Address and Mobile Number or Email account.
+* Passengers have to select a package from the deal. <br>
+
+**Post-Condition:**
+* Successful: Passengers will have a premium membership 
+* Unsuccessful: Due to wrong Username, Password, NID, network error or transaction error, passenger will be unable to get a premium membership <br>
+
+**Exception:**  
+* User provide wrong information
+* User may face server issue <br>
+
+### Title: Apply for premium card.
+**Actor:** Passenger <br><br>
+**Scenario:** <br>
+* Passenger will reach the home page
+* They will find the Login option on Homepage
+* They will Log in to the system using their Username and Password
+* They will find the ‘Apply for Premium Card’ option in their premium member page
+* They will apply for the membership card by providing basic information
+* The administration will verify the application
+* The administration will send conformation Email/SMS to the passenger <br>
+
+**Precondition:**
+* Passengers have to have internet connectivity and device
+* Passengers have to have registered premium account with valid Username and Password.
+* URL of Login Page or Access to Homepage
+* Valid information for the application <br>
+
+
+**Post-Condition:**
+* Successful: The passenger will get an electronic membership card.
+* Unsuccessful: Due to network error or server issue, passenger may not get to apply for the membership card. <br>
+
+**Exception:**
+* Passenger provides wrong information <br>
+
+### Title: Post Complains and Feedback
+**Actor:** Passenger <br><br>
+**Scenario:** 
+* Passengers will reach the home page
+* They will find the ‘Post Complains and Feedback’ option from the home page
+* Passengers who have a membership account will directly post their complain or feedback by login in to their account 
+* Passengers who doesn’t have an account will proceed with ‘general passenger’ option and post their complain or feedback with providing their name and contact number <br>
+
+**Precondition:**
+* Passengers have to have internet connection and device
+* URL of registration Page or Access to Homepage <br>
+
+**Post-Condition:**
+* Successful: Passengers will post their complains or feedback
+* Unsuccessful: Passengers will not be able to post their complains or feedback. <br>
+
+**Exception:** User may face server issue <br> 
+
+### Title: Check Fair Chart
+**Actor:** Passenger <br><br>
+Scenario: 
+* Passengers will reach the home page
+* They will find the ‘Fair Chart’ option from navigation bar of the home page
+* They will see the price of ticket for each route or destination of each train <br>
+
+**Precondition:**
+* Passengers have to have internet connection and device
+* URL of registration Page or Access to Homepage <br>
+
+**Post-Condition:**
+* Successful: Passengers will see the fair chart
+* Unsuccessful: Passengers will not be able to see the fair chart. <br>
+
+
+**Exception:** User may face server issue
+
 
 ### Title: Receive Confirmation
 **Actors:** Passenger
