@@ -187,4 +187,84 @@
 **Exception:**
 * 	Due to system error or insufficient balance, Passenger may fail to pay online.
 
-### Fowzia's Part (to be added)
+### Actor: Administrator
+## Title: 
+    Check Complains and Feedback
+## Scenario:
+* Administrator will reach the home page.
+* They will Log in to the system using their Username and Password.
+* They will find the ‘Check Complains and Feedback’ option from the home page,
+* System shows the comments and feedback that passengers has been posted on the site.
+## Precondition:
+*Administrators have internet connection and device
+* URL of Login Page or Access to Homepage
+* Administrators are familiar with web browsing and can interact with website.
+* At least one passenger need to complain or give feedback on the site.
+## Post-Conditions:
+* Successful: Administrator can check the comments and feedbacks of the passengers about their experiences.
+* Unsuccessful: Administrator will not be able to check the comments and feedbacks.
+## Exception:
+* Users may face server issues.
+### Actor: Administrator
+## Title: 
+     Check Ticket Selling History
+## Scenario:
+* Administrator will reach the home page.
+* They will Log in to the system using their Username and Password.
+* They will find the ‘Check Ticket Selling History’ option from the home page.
+* Administrator clicks on that option and it takes them to a page where they can view how many tickets of each trains has been purchased by passengers.
+## Precondition:
+* Administrators have internet connection and device
+* URL of Login Page or Access to Homepage
+* Administrators are familiar with web browsing and can interact with website.
+* At least one passenger need to buy a ticket with a valid ticket number.
+## Post-Conditions:
+* Successful: Administrators can view check the selling history of the tickets.
+* Unsuccessful: Due to network error or heavy traffics, administrators will unable to see the selling history of the tickets.
+## Exception: 
+* Due to Database related issues or System error, user may fail to check the ticket selling history.
+### Actor: Employee
+## Title: 
+     Check Ticket Validation
+## Scenario:
+* Employee will reach the home page.
+* They will Log in to the system using their Username and Password.
+* They will find the ‘Check Ticket Validation’ option from the home page.
+* System will ask the ticket number for validation checking whereas it’s valid for that specific date or not.
+## Precondition:
+* Employees have internet connection and device.
+* URL of Login Page or Access to Homepage.
+* Employees are familiar with web browsing and can interact with website.
+* Employees need any kind of ticket number to check for validation.
+## Post-Conditions:
+* Successful: Employees can check the validation of the ticket using ticket number.
+* Unsuccessful: Due to network error or heavy traffics, employees will unable to check the validation of the tickets.
+## Exception: 
+* Users may face server issues.
+### Actor: Employee
+## Title: 
+    Sell Ticket
+## Scenario:
+* Employee will reach the home page.
+* They will Log in to the system using their Username and Password.
+* They will find the ‘Sell Ticket’ option from the home page.
+* Employee enters destination information of the passengers on the tab.
+* System creates a ticket number for validity.
+* Passenger clear the payment.
+* System print the soft copy of the ticket.
+* Passenger gets the hard copy of ticket. 
+
+## Precondition:
+* Employees have internet connection and device.
+* URL of Login Page or Access to Homepage.
+* Employees are familiar with web browsing and can interact with website.
+## Post-Conditions:
+* Successful: Employees can sell tickets successfully
+* Unsuccessful: Due to wrong password, network error or heavy traffics, employees unable log-in into the site as well as unable to sell tickets.
+## Exception:
+* User gives the wrong email address/password.
+* Due to Database related issues or System error, user may fail to sell ticket
+
+
+
+
