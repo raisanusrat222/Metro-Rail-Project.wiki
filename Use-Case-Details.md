@@ -16,9 +16,10 @@
 * 	Successful: Passenger can check the train schedule with names so that they can know the metro-rail timetable
 * 	Unsuccessful: Due to wrong password, network error or heavy traffics, passengers can’t check the train schedule
 ## Exception:  
-•	Due to Database related issues or System error, user may fail to check the train schedule 
+* 	Due to Database related issues or System error, user may fail to check the train schedule 
    
 ### Title: Purchase Ticket  
+## Actor : Passenger
  
 ## Scenario:
 * 	Passenger chooses an option named “Buy Tickets” on the navigation bar of the homepage
@@ -41,9 +42,9 @@
 * 	Unsuccessful: Due to wrong password, network error or heavy traffics, passenger can’t buy the ticket
 
 ## Exception: 
-•	User gives the wrong email address/phone number
-•	User has insufficient balance
-•	Due to Database related issues or System error, user may fail to buy a ticket
+* 	User gives the wrong email address/phone number
+* 	User has insufficient balance
+* 	Due to Database related issues or System error, user may fail to buy a ticket
 
 ### Title: Check train information
 
@@ -60,11 +61,11 @@
 * 	URL of Login Page or Access to Homepage
 * 	Passengers are familiar with web browsing and can interact with website
 ## Postcondition:
-•	Successful: Passenger can view check the information about the metro rail
-•	Unsuccessful: Due to network error or heavy traffics, passengers will unable to see the information
+* 	Successful: Passenger can view check the information about the metro rail
+* 	Unsuccessful: Due to network error or heavy traffics, passengers will unable to see the information
 
 ## Exception:
-•	Due to Database related issues or System error, user may fail to check the train information
+* 	Due to Database related issues or System error, user may fail to check the train information
 
 ### Actor: Passenger
 ## Title: Cancel Ticket
