@@ -1,7 +1,6 @@
 ### Title: Check train schedule
 
-## Actor:
- Passenger
+## Actor:## Passenger
 ## Scenario:
 * 	Passenger enters the metro-rail home page 
 * 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
@@ -20,8 +19,7 @@
 * 	Due to Database related issues or System error, user may fail to check the train schedule 
    
 ### Title: Purchase Ticket  
-## Actor :
- Passenger
+## Actor :## Passenger
  
 ## Scenario:
 * 	Passenger chooses an option named “Buy Tickets” on the navigation bar of the homepage
