@@ -1,6 +1,6 @@
 ### Title: Check train schedule
 
-## Actor:## Passenger
+***Actors:*** Passenger
 ## Scenario:
 * 	Passenger enters the metro-rail home page 
 * 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
