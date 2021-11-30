@@ -36,3 +36,15 @@
 
 ![262418531_318151840156198_1665763099680426178_n](https://user-images.githubusercontent.com/83219813/144053174-a9885b6e-d2ab-4e40-91fd-d63b46a3589d.jpg)
 ![261320287_473440237460672_4564952902020771989_n](https://user-images.githubusercontent.com/83219813/144068397-2b118123-1996-46e3-96d1-8923d35d0bca.jpg)
+
+
+## Premium Member Registration:
+![1](https://user-images.githubusercontent.com/76701433/144103529-59215599-89a9-4265-9b05-1ea498d7217c.jpeg)
+
+## Premium Member Page: 
+![3](https://user-images.githubusercontent.com/76701433/144103630-123f8ad3-24f7-4fab-b280-0f7281a2ab6d.jpeg)
+
+## Fare chart, post complaint/feedback:
+![2](https://user-images.githubusercontent.com/76701433/144103662-1bca8783-316c-4fc5-970f-9d2a4a04ddaf.jpeg)
+
+
