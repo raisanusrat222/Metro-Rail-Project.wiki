@@ -1,27 +1,27 @@
 ### Title: Check train schedule
 
-***Actors:*** Passenger
-## Scenario:
+**Actors:** Passenger
+** Scenario:**
 * 	Passenger enters the metro-rail home page 
 * 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
 * 	Passenger clicks on that option and it takes them to a page where he/she has to provide the information of the source, destination, and date
 * 	System shows the basic information of that train and also shows the arrival time at the source station and reaching time at the destination.
-## Precondition:
+**Precondition:**
 *       Passenger have internet connection and device
 * 	URL of Login Page or Access to Homepage
 * 	Passengers are familiar with web browsing and can interact with website
 * 	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
 
-## Postcondition:
+** Postcondition:**
 * 	Successful: Passenger can check the train schedule with names so that they can know the metro-rail timetable
 * 	Unsuccessful: Due to wrong password, network error or heavy traffics, passengers can’t check the train schedule
-## Exception:  
+**Exception:**  
 * 	Due to Database related issues or System error, user may fail to check the train schedule 
    
 ### Title: Purchase Ticket  
-## Actor :## Passenger
+** Actor :**Passenger
  
-## Scenario:
+**Scenario:**
 * 	Passenger chooses an option named “Buy Tickets” on the navigation bar of the homepage
 * 	Passenger is shown a page for their ticket purchase, allowing them to provide some information(source, destination, trip date)
 * 	Passenger enters his name, email address, phone number
@@ -32,63 +32,63 @@
 * 	Passenger gets the soft copy of ticket and a confirmation SMS/email
 * 	Passenger has to print the soft copy of the ticket
 
-## Precondition:
+**Precondition:**
 * 	Passengers have internet connection and device
 * 	URL of Login Page or Access to Homepage
 *  	Passengers are familiar with web browsing and can interact with the website
 
-## Postcondition:
+**Postcondition:**
 * 	Successful: Passenger can purchase a ticket successfully
 * 	Unsuccessful: Due to wrong password, network error or heavy traffics, passenger can’t buy the ticket
 
-## Exception: 
+**Exception:** 
 * 	User gives the wrong email address/phone number
 * 	User has insufficient balance
 * 	Due to Database related issues or System error, user may fail to buy a ticket
 
 ### Title: Check train information
 
-## Actor: Passenger
+** Actor:** Passenger
 
-## Scenario:
+** Scenario:**
 * 	Passengers enters the metro rail homepage
 * 	Passenger find an option named “About Us” on the navigation bar of the homepage
 * 	Passenger click on that option and can read about the security and environment of the metro rail
 * 	System provides some pictures of the inside and outside of train
 * 	Passenger is ensured about their traveling safety by metro rail.
-##  Precondition:
+**Precondition:**
 * 	Passengers have internet connection and device
 * 	URL of Login Page or Access to Homepage
 * 	Passengers are familiar with web browsing and can interact with website
-## Postcondition:
+**Postcondition:**
 * 	Successful: Passenger can view check the information about the metro rail
 * 	Unsuccessful: Due to network error or heavy traffics, passengers will unable to see the information
 
-## Exception:
+**Exception:**
 * 	Due to Database related issues or System error, user may fail to check the train information
 
 
 ### Title: Cancel Ticket
 
-## Actor: Passenger
+**Actor:** Passenger
 
-## Scenario: 
+**Scenario:** 
 * 	Passenger chooses an option named “Cancel Tickets” on the navigation bar of the homepage
 * 	Passenger is shown a page for their ticket cancelling, allowing them to provide some information(ticket number)
 * 	System validates the passenger ticket number
 * 	Passenger gets the soft copy of ticket cancelling slip.
 * 	Passenger has to print the soft copy of that ticket, and they can get a full refund by showing that slip. And if they cancel the tickets before two days of the train schedule, otherwise they will get half.
 
-## Precondition: 
+**Precondition:** 
 * 	Passengers have internet connection and device
 * 	URL of Login Page or Access to Homepage
 * 	Passengers are familiar with web browsing and can interact with website
 * 	At least one passenger bought a ticket before and has a valid ticket number
 
-## Postcondition:
+**Postcondition:**
 *       Successful: Passenger can cancel a ticket successfully.
 * 	Unsuccessful:  Due to network error or heavy traffics, passenger will unable to cancel the ticket
-## Exception: 
+**Exception:** 
 * 	Passenger provides wrong ticket number
 * 	Passenger doesn’t have a valid ticket number/ticket is expired
 
