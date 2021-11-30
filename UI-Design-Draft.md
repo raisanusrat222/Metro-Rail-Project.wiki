@@ -10,13 +10,13 @@
 ## Ticket Purchase:
 ![CamScanner 11-30-2021 18 29_2](https://user-images.githubusercontent.com/71133154/144069673-17e16431-f014-4f13-a566-7960bad1f79e.jpg) 
 
-##Train Information:
+## Train Information:
 ![CamScanner 11-30-2021 18 29_3](https://user-images.githubusercontent.com/71133154/144069710-71ce6450-261c-4045-8907-ad01c1e04be9.jpg) 
 
-##Ticket cancel
+## Ticket cancel:
 ![CamScanner 11-30-2021 18 29_4](https://user-images.githubusercontent.com/71133154/144070070-5e74148f-5fa1-4836-ab82-8275e62b5ce8.jpg) 
 
-##Ticket postpone
+## Ticket postpone:
 ![CamScanner 11-30-2021 18 29_5](https://user-images.githubusercontent.com/71133154/144070116-3786bc64-2d0d-4939-942d-fc91dc75176e.jpg) 
 
 
