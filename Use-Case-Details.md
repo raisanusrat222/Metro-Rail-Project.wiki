@@ -3,10 +3,11 @@
 **Actors:** Passenger
 
 **Scenario:**
-* 	Passenger enters the metro-rail home page 
-* 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
-* 	Passenger clicks on that option and it takes them to a page where he/she has to provide the information of the source, destination, and date
-* 	System shows the basic information of that train and also shows the arrival time at the source station and reaching time at the destination.
+* 	Passengers have internet connection and device
+* 	URL of Login Page or Access to Homepage
+* 	Passengers are familiar with web browsing and can interact with website
+* 	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
+
 
 **Precondition:**
 *       Passengers have internet connection and device
