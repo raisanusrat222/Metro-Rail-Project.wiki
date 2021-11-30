@@ -1,6 +1,6 @@
 ### Title: Check train schedule
 
-**Actors:** Passenger
+**Actor:** Passenger
 
 **Scenario:**
 
