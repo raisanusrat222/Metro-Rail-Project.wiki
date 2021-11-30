@@ -2,7 +2,7 @@
 
 **Actors:** Passenger
 
-** Scenario:**
+**Scenario:**
 * 	Passenger enters the metro-rail home page 
 * 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
 * 	Passenger clicks on that option and it takes them to a page where he/she has to provide the information of the source, destination, and date
@@ -14,7 +14,7 @@
 * 	Passengers are familiar with web browsing and can interact with website
 * 	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
 
-** Postcondition:**
+**Postcondition:**
 * 	Successful: Passenger can check the train schedule with names so that they can know the metro-rail timetable
 * 	Unsuccessful: Due to wrong password, network error or heavy traffics, passengers can’t check the train schedule
 
@@ -23,7 +23,7 @@
    
 ### Title: Purchase Ticket  
 
-** Actor :** Passenger
+**Actor:** Passenger
  
 **Scenario:**
 * 	Passenger chooses an option named “Buy Tickets” on the navigation bar of the homepage
@@ -52,9 +52,9 @@
 
 ### Title: Check train information
 
-** Actor:** Passenger
+**Actor:** Passenger
 
-** Scenario:**
+**Scenario:**
 * 	Passengers enters the metro rail homepage
 * 	Passenger find an option named “About Us” on the navigation bar of the homepage
 * 	Passenger click on that option and can read about the security and environment of the metro rail
