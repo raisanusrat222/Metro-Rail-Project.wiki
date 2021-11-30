@@ -1,4 +1,24 @@
-### Raisa's Part(to be added)
+### Title: Check train schedule
+
+## Actor: Passenger
+## Scenario:
+•	Passenger enters the metro-rail home page 
+•	Passenger finds the option named “train schedule” on the navigation bar of the homepage
+•	Passenger clicks on that option and it takes them to a page where he/she has to provide the information of the source, destination, and date
+•	System shows the basic information of that train and also shows the arrival time at the source station and reaching time at the destination.
+## Precondition:
+•	Passengers have internet connection and device
+•	URL of Login Page or Access to Homepage
+•	Passengers are familiar with web browsing and can interact with website
+•	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
+
+## Postcondition:
+•	Successful: Passenger can check the train schedule with names so that they can know the metro-rail timetable
+•	Unsuccessful: Due to wrong password, network error or heavy traffics, passengers can’t check the train schedule
+## Exception:  
+•	Due to Database related issues or System error, user may fail to check the train schedule    
+
+
 
 ### Title: Login
 **Actors:** Passenger, Employee, Administrator
