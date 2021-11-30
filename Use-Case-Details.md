@@ -9,10 +9,10 @@
 * 	System shows the basic information of that train and also shows the arrival time at the source station and reaching time at the destination.
 
 **Precondition:**
-*       Passengers have internet connection and device
-* 	URL of Login Page or Access to Homepage
-* 	Passengers are familiar with web browsing and can interact with website
-* 	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
+*         Passengers have internet connection and device
+*  	URL of Login Page or Access to Homepage
+*  	Passengers are familiar with web browsing and can interact with website
+*  	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
 
 **Postcondition:**
 * 	Successful: Passenger can check the train schedule with names so that they can know the metro-rail timetable
