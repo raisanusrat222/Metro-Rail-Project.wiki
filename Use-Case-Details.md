@@ -67,8 +67,11 @@
 ## Exception:
 * 	Due to Database related issues or System error, user may fail to check the train information
 
-### Actor: Passenger
-## Title: Cancel Ticket
+
+### Title: Cancel Ticket
+
+## Actor: Passenger
+
 ## Scenario: 
 * 	Passenger chooses an option named “Cancel Tickets” on the navigation bar of the homepage
 * 	Passenger is shown a page for their ticket cancelling, allowing them to provide some information(ticket number)
