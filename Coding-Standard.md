@@ -14,8 +14,8 @@ Example : is_employee=True
 
 ### Constant Name:
 
-Constants are usually defined on a module level and written in all capital letters with underscores separating words to enhance readability. Examples include MAX_OVERFLOW and TOTAL.
-Function Name: We should use lowercase words or separate words by the underscore.Example : myfunction, my_function
+* Constants are usually defined on a module level and written in all capital letters with underscores separating words to enhance readability. Examples include MAX_OVERFLOW and TOTAL.
+* Function Name: We should use lowercase words or separate words by the underscore.Example : myfunction, my_function
 
 ### Method Name:
 
