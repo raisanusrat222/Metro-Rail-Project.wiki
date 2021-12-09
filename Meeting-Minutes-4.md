@@ -11,6 +11,6 @@
 |    Actions	                             |  Allocated Team Member |   Deadline  |
 | ------------------------------------------ | ---------------------- | ----------- |
 | Coding for "Premium Member Registration"   |           AZF          |   15/12/21  |
-| Coding for "Check Train Schedule"          |           RNC	      |   15/12/21  |
+| Coding for "Check Train Schedule, Homepage"          |           RNC	      |   15/12/21  |
 | Coding for "Sell Ticket"                   |           FAR	      |   15/12/21  |
 | Coding for "Purchase/Cancel Ticket" 	     |           MFH	      |   15/12/21  |
