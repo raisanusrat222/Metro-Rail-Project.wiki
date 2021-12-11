@@ -4,10 +4,11 @@
 
 **Scenario:**
 
-* 	Passengers have internet connection and device
-* 	URL of Login Page or Access to Homepage
-* 	Passengers are familiar with web browsing and can interact with website
-* 	Passenger have basic knowledge of online payment method and have a card or a mobile banking number
+* 	Passenger enters the metro-rail home page 
+* 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
+* 	Passenger clicks on that option and it takes them to a page where he/she has to provide the information of their source and destination
+* 	System shows the basic information of that train and also shows the arrival time at the source station and reaching time at the destination.
+
 
 
 **Precondition:**
@@ -63,10 +64,12 @@
 * 	Passenger click on that option and can read about the security and environment of the metro rail
 * 	System provides some pictures of the inside and outside of train
 * 	Passenger is ensured about their traveling safety by metro rail.
+
 **Precondition:**
 * 	Passengers have internet connection and device
 * 	URL of Login Page or Access to Homepage
 * 	Passengers are familiar with web browsing and can interact with website
+
 **Postcondition:**
 * 	Successful: Passenger can view check the information about the metro rail
 * 	Unsuccessful: Due to network error or heavy traffics, passengers will unable to see the information
