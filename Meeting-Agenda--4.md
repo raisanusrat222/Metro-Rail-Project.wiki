@@ -3,7 +3,7 @@
 
 # Information Update/Reminders
 
-* The next 4 weeks, we are going to work on our remaining frontend and backend implementation.
+* The next 4 weeks, we are going to work on our frontend and backend implementation.
 * We will update our implemented codes on Github regularly.
 
 # Decisions needed
