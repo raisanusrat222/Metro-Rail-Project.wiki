@@ -1,5 +1,5 @@
 # Date/Location
-26th December at 7pm on Google Meet.
+27th December at 7pm on Google Meet.
 
 # Information Update/Reminder
 * We will Work on Unit Testing in upcoming week
