@@ -1,5 +1,5 @@
 # Date/Location
-21th December 2021 at 7.00 PM on Google Meet.
+21st December 2021 at 7.00 PM on Google Meet.
 
 # Information Update/Reminders
 
