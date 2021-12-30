@@ -138,9 +138,8 @@ Operating environment for the Metro rail system is listed below:
 
 **Confirmation:**
 * 	User will find the Train Schedule option on Navigation bar of the homepage.
-* 	User has to just click on that, it will take them to a page where they have to provide the information of their source station and destination.
-* 	User will also provide the date they want to make the trip. This is optional.
-* 	If any or multiple train takes the route of the provided source and destination, this system will show basic information of those trains and it will also show the arrival time at the source station and reaching time at the destination. 
+* 	User has to just click on that, it will take them to a page where they can check the information of source station and destination
+* 	This system will show basic information of those trains and it will also show the arrival time at the source station and reaching time at the destination. 
 
 
 2.	**As a** user,<br>
@@ -266,7 +265,7 @@ Operating environment for the Metro rail system is listed below:
       **So that** I can conduct administrative procedures properly. <br>
 
 **Confirmation:**
-* 	Administrators with specific Username and password can log into the system and check the selling history.
+* 	Administrators with specific Username and password can log into the system and check the selling history of users tickets,employee tickets, and premium tickets
 
 
 14.	**As an** administrator, <br>
