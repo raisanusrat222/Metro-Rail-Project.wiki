@@ -6,7 +6,7 @@
 
 * 	Passenger enters the metro-rail home page 
 * 	Passenger finds the option named “train schedule” on the navigation bar of the homepage
-* 	Passenger clicks on that option and it takes them to a page where he/she has to provide the information of their source and destination
+* 	Passenger clicks on that option and it takes them to a page where he/she can view  the information of their source and destination
 * 	System shows the basic information of that train and also shows the arrival time at the source station and reaching time at the destination.
 
 
